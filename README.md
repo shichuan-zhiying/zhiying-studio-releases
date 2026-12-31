@@ -21,7 +21,7 @@
 ## 文件校验
 
 ```text
-530df4e889701f3e6076701cb90c3634960b2a3323e6b6e1789e6af90f0e3850  Zhiying-Studio-0.3.0-beta.3-x64-Setup.exe
+5ab0a75f172524960a990b45ea8e7f06c5e000f8ec7deda396aa8198eb0be18c  Zhiying-Studio-0.3.0-beta.3-x64-Setup.exe
 ```
 
-安装包大小为 168,193,800 字节。[查看本次预发布](https://github.com/shichuan-zhiying/zhiying-studio-releases/releases/tag/v0.3.0-beta.3) · [查看原版下载](https://github.com/shichuan-zhiying/zhiying-studio-releases/releases/latest)
+安装包大小为 168,193,846 字节。[查看本次预发布](https://github.com/shichuan-zhiying/zhiying-studio-releases/releases/tag/v0.3.0-beta.3) · [查看原版下载](https://github.com/shichuan-zhiying/zhiying-studio-releases/releases/latest)
