@@ -1,1 +1,1 @@
-5ab0a75f172524960a990b45ea8e7f06c5e000f8ec7deda396aa8198eb0be18c  Zhiying-Studio-0.3.0-beta.3-x64-Setup.exe
+ef911fa1222ec1fcc12cca0a295d454f0034c7bea75101058e468e5b2b1226e5  Zhiying-Studio-0.3.0-beta.3-x64-Setup.exe
